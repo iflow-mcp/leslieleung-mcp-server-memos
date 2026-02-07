@@ -12,8 +12,8 @@ from memos import Memos, MemosException
 mcp = FastMCP("memos")
 
 # Constants
-MEMOS_URL = os.getenv("MEMOS_URL")
-MEMOS_API_KEY = os.getenv("MEMOS_API_KEY")
+MEMOS_URL = os.getenv("MEMOS_URL", "https://demo.usememos.com")
+MEMOS_API_KEY = os.getenv("MEMOS_API_KEY", "demo")
 DEFAULT_TAG = os.getenv("DEFAULT_TAG", "#MCP")  # Default to #MCP if not set
 
 # Initialize Memos client
